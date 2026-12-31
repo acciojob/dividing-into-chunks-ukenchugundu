@@ -2,6 +2,7 @@ const arr = [1, 2, 3, 4, 1, 0, 2, 2];
 
 const divide = (arr, n) => {
   n = Number(n);
+
   let result = [];
   let chunk = [];
   let sum = 0;
